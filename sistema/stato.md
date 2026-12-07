@@ -102,7 +102,7 @@ Aggiornare questo file a ogni cambiamento.
 - REGOLA IN VIGORE dal 23/10: si scrive ad Alessandro solo se arriva un commento nuovo o se e' lui a chiedere di ripartire. La sera, solo se c'e' qualcosa da fare stasera. Il materiale in coda resta pronto e non si sollecita.
 - 19/11 SERA, ALESSANDRO TORNA A SCRIVERE dopo ventotto giorni di silenzio, e lo fa perche' ha ripreso a pubblicare da solo: reel con SportPlatz e storia di rilancio la sera del 18/11, piu' la domanda sul calo dei follower. Non ha chiesto di far ripartire la griglia, quindi la regola del 23/10 resta in vigore e il materiale in coda resta senza solleciti. Cosa e' cambiato: a) il reel e' nato da una richiesta della palestra, quindi la strada delle collaborazioni funziona meglio quando parte dall'altra parte, non da una nostra proposta; b) il primo contenuto video e' uscito senza che servisse convincerlo; c) il manager ha sbagliato due volte nello stesso giorno, dicendo che non c'era nessun post nuovo e poi che il calo dei follower veniva da prima del reel, perche' si e' fidato di media_count fermo a 7. Da qui la regola nuova sui post in collaborazione. Offerta una storia di seguito verso il quiz del sito, in attesa di ok.
 - 20/11 MATTINA: la storia di seguito al reel e' stata preparata davvero (immagine, script, bozza, istruzioni) e mandata in chat, invece di restare un'idea offerta. E' l'unica eccezione al silenzio della regola del 23/10, e si regge sul fatto che e' Alessandro ad aver riaperto la conversazione la sera prima: il materiale in coda vecchio (gonfiore, quanto peso) resta senza solleciti. Se non risponde, non si richiede.
-- Nota sul resoconto mensile: il prossimo cade lunedi' 07/12. Fino ad allora vale solo la regola del 23/10.
+- RESOCONTO MENSILE MANDATO la mattina del 07/12, vedi la sezione in fondo a questo file. Il prossimo cade lunedi' 04/01/2027. Fino ad allora valgono la regola del 23/10 e quella del 26/11: nessun sollecito, nessuna data nuova sui contenuti in coda.
 
 ## Nuova linea contenuti (22/09, Alessandro chiede un mix: rappresentare la sua persona e far crescere i follower; la scelta la lascia al manager)
 - Post: uno a settimana, con foto VERE scattate da Alessandro. Niente grafiche a modello, niente testo sull'immagine. Didascalia breve, con un'opinione chiara, tono da persona e non da volantino.
@@ -160,3 +160,29 @@ Temi alternati, nessuna ripetizione di fila. Tutti gli indirizzi raw delle 13 im
 
 ### Nota operativa
 In questa sessione l'API GitHub non e' raggiungibile in diretta dal contenitore. Si legge da raw.githubusercontent.com e si scrive con Composio (GITHUB_CREATE_OR_UPDATE_FILE_CONTENTS, account promenzioalessandro-a11y). Le immagini si generano con gli script di sistema/v2 e i font Inter si scaricano da unpkg.com/@expo-google-fonts/inter@0.4.1.
+## 7 dicembre 2026, resoconto mensile (primo lunedi' del mese)
+
+Mandato in chat e con notifica al telefono la mattina del 07/12. E' un resoconto, non un sollecito: nessuna data nuova e' stata messa su nessun contenuto, nessuna pubblicazione e' stata programmata, nessuna anteprima e' stata rimandata.
+
+### Dati del mese (7 novembre - 7 dicembre, Windsor, connettore instagram, account 17841401419334510)
+- Follower 503 oggi contro 506 del 7 novembre: meno 3. Nuovi follower nei trenta giorni: 4 in tutto (1 il 19/11, 2 il 25/11, 1 il 26/11), quindi circa 7 disiscrizioni. Seguiti 291, media_count fermo a 7.
+- Visualizzazioni 2.816 negli ultimi trenta giorni contro 5.213 nei trenta precedenti: meno 46 per cento. Di quelle 2.816, 1.590 (il 56 per cento) sono del 18 e 19 novembre, cioe' la coda del reel con SportPlatz.
+- Account che hanno interagito: 37 contro 65 del mese precedente.
+- Tocchi sul link del profilo: ZERO per sessanta giorni di fila (08/10 - 06/12). In due mesi nessuno e' arrivato al sito da Instagram. E' il dato peggiore del mese.
+- Giorni senza contenuti: visualizzazioni tra 2 e 20. Il profilo esiste solo nei giorni in cui si pubblica.
+- Visite al profilo: profile_views_1d resta vuoto, metrica deprecata, confermato anche questo mese. Nel resoconto si dichiara che il dato non esiste piu' e si danno views, accounts_engaged e profile_links_taps al suo posto.
+
+### Migliore e peggiore del mese
+- MIGLIORE: il reel con SportPlatz del 18/11, unico contenuto del mese. 831 visualizzazioni il primo giorno, 759 il secondo, 33 interazioni il 18/11, e tutti i nuovi follower del mese arrivano nei giorni subito dopo. Motivo: il pubblico era quello della palestra, non quello dell'account. Conferma la linea delle collaborazioni che partono dall'altra parte.
+- PEGGIORE: nessun post proprio. Il feed e' fermo al 30/09 e i due caroselli v2 pronti non sono usciti. Non c'e' un post del mese da misurare, e questa e' la cosa da dire invece di inventare un confronto.
+
+### Cosa cambia, PROPOSTO il 07/12 e NON ANCORA APPROVATO
+- Chiusa la griglia dei due post a settimana: Alessandro non la usa e produce solo scadenze mancate. Il materiale dei quattro contenuti pronti resta nel repo, senza data.
+- Si punta sulle due cose che hanno mosso i numeri: le collaborazioni quando la proposta arriva dall'altra parte (SportPlatz), e le storie che pubblica lui dall'app.
+- Detto esplicitamente che se vuole ripartire con un post basta che lo dica e si programma, e che non gli verra' richiesto.
+- ATTENZIONE: e' la proposta del manager, non una decisione di Alessandro. Finche' non risponde valgono la regola del 23/10 e quella del 26/11, e i quattro contenuti restano pronti e senza data. Non trattare questa sezione come un ok.
+
+### Verifiche fatte il 07/12
+- I 13 indirizzi raw delle immagini dei due caroselli v2 (media/gonfiore/v1/01-07.jpg e media/allenamento/v1/01-06.jpg) rispondono tutti 200 e image/jpeg.
+- Nessun commento nuovo: l'ultimo in assoluto resta quello del 30/09. Nessuna storia attiva.
+- Follower giorno per giorno con follower_count_1d sugli ultimi 30 giorni: funziona, zero in tutti i giorni tranne 19/11, 25/11 e 26/11.
